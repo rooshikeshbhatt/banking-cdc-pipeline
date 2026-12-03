@@ -667,7 +667,7 @@ I also keep a private runbook that is **not** in this repo, because it holds pas
 | 8 | `SCD2_snapshots` ends with `dbt_snapshot` | `dbt_snapshot >> dbt_run_marts` | Without it, the marts could run before the snapshot |
 | 9 | `.gitignore` | Same, plus `.venv/` | uv keeps the venv inside the project |
 | 10 | Imports in the plan's order | Sorted with `ruff check --fix` in 5 files | ruff 0.17 checks import order by default, so CI would fail |
-| 11 | Repo `banking-modern-datastack`, HTTPS remote | Repo `banking-cdc-pipeline`, SSH remote | My naming; SSH is how I use GitHub |
+| 11 | Repo `banking-cdc-pipeline`, HTTPS remote | Repo `banking-cdc-pipeline`, SSH remote | My naming; SSH is how I use GitHub |
 | 12 | Power BI Desktop dashboard | Power BI web (connection + measures), plus my own Streamlit dashboard and the `ops/` scripts | Desktop is Windows-only; the dashboard and scripts keep working when a trial ends |
 | 13 | (not part of the plan) | README, screenshots and this file | So the project can be understood and rebuilt by anyone |
 
@@ -689,7 +689,3 @@ What I kept from the plan on purpose: the every-minute schedule of the load DAG 
 10. **Automate the thing you know will happen again.** A trial ending is guaranteed, so the account switch is one command now.
 
 What's still on my list is in the README's [known limitations](README.md#known-limitations-and-what-id-improve). The first item is fixing the consumer so it never loses a partial batch.
-
----
-
-Credit - datawithjay
