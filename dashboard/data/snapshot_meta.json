@@ -1,0 +1,9 @@
+{
+  "exported_at": "2026-12-03 02:02 UTC",
+  "snowflake_account": "YJNAOQZ-BC31517",
+  "rows": {
+    "DIM_CUSTOMERS": 100,
+    "DIM_ACCOUNTS": 200,
+    "FACT_TRANSACTIONS": 550
+  }
+}

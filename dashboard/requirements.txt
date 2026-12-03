@@ -1,0 +1,6 @@
+# Dashboard dependencies (also used by Streamlit Community Cloud, which reads the
+# requirements file next to the app first). Snapshot mode needs only these;
+# live mode also uses snowflake-connector-python, which dbt-snowflake already installs.
+streamlit>=1.50
+altair>=5
+pandas>=2.2
